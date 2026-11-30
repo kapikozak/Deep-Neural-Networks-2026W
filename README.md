@@ -17,3 +17,9 @@ Repository for Deep Neural Network course held in 2026/27 autumn semester.
 
 ### PyTorch basics
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn05_torch.ipynb)
+
+### Deeper networks
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn06_deeper_nets.ipynb)
+
+### UNet
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn07b_UNet.ipynb)
