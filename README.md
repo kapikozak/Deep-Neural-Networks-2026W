@@ -1,32 +1,31 @@
-# Deep-Neural-Networks-2026W
-Repository for Deep Neural Network course held in 2026/27 autumn semester.
+# Deep Neural Networks — 2026/27
 
-## Notebooks
+Repository for the Deep Neural Networks course held in the 2026/27 autumn semester.
 
-### Preliminaries
+## Contents
 
-#### EDA, linear regression, cross-validation
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn01_EDA.ipynb)
+- [Preliminaries](#1-preliminaries)
+- [Computer Vision](#2-computer-vision)
+- [Language Models & Transformers](#3-language-models--transformers)
 
-#### MSLE, chain rule 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn02_MSLE.ipynb)
+## 1. Preliminaries
 
-#### Backpropagation
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn03_backprop.ipynb)
+| Notebook | Topic | Google Colab |
+|:--:|---|:--:|
+| 01 | Exploratory Data Analysis, Linear Regression & Cross-Validation | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn01_EDA.ipynb) |
+| 02 | MSLE & Chain Rule | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn02_MSLE.ipynb) |
+| 03 | Backpropagation | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn03_backprop.ipynb) |
+| 04 | Better MNIST | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn04_better_MNIST.ipynb) |
 
-#### Better MNIST
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn04_better_MNIST.ipynb)
+## 2. Computer Vision
 
-### Computer Vision
+| Notebook | Topic | Google Colab |
+|:--:|---|:--:|
+| 05 | PyTorch Basics | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn05_torch.ipynb) |
+| 06 | Deeper Networks | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn06_deeper_nets.ipynb) |
+| 07 | U-Net | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn07b_UNet.ipynb) |
+| 08 | Adversarial Attacks | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn08a_adversarial_attack.ipynb) |
 
-#### PyTorch basics
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn05_torch.ipynb)
+## 3. Language Models & Transformers
 
-#### Deeper networks
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn06_deeper_nets.ipynb)
-
-#### UNet
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn07b_UNet.ipynb)
-
-
-### Language Models & Transformer Architectures
+*Coming soon.*
