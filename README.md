@@ -27,3 +27,6 @@ Repository for Deep Neural Network course held in 2026/27 autumn semester.
 
 #### UNet
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn07b_UNet.ipynb)
+
+
+### Language Models & Transformer Architectures
