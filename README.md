@@ -28,4 +28,6 @@ Repository for the Deep Neural Networks course held in the 2026/27 autumn semest
 
 ## 3. Language Models & Transformers
 
-*Coming soon.*
+| Notebook | Topic | Google Colab |
+|:--:|---|:--:|
+| 10 | Transformers | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn10_transformer.ipynb) |
