@@ -31,3 +31,11 @@ Repository for the Deep Neural Networks course held in the 2026/27 autumn semest
 | Notebook | Topic | Google Colab |
 |:--:|---|:--:|
 | 10 | Transformers | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn10_transformer.ipynb) |
+
+
+## 4. Coding Exercises
+
+| Notebook | Topic | Google Colab |
+|:--:|---|:--:|
+| ex01 | Periodic Boundary | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/ex01_periodic_boundary.ipynb) |
+| t1 | Patch Pooling | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/t1_patch_pooling.ipynb) |
