@@ -7,6 +7,7 @@ Repository for the Deep Neural Networks course held in the 2026/27 autumn semest
 - [Preliminaries](#1-preliminaries)
 - [Computer Vision](#2-computer-vision)
 - [Language Models & Transformers](#3-language-models--transformers)
+- [Coding Exercises](#4-coding-exercises)
 
 ## 1. Preliminaries
 
