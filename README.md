@@ -25,8 +25,7 @@ Repository for the Deep Neural Networks course held in the 2026/27 autumn semest
 | 05 | PyTorch Basics | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn05_torch.ipynb) |
 | 06 | Deeper Networks | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn06_deeper_nets.ipynb) |
 | 07 | U-Net | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn07b_UNet.ipynb) |
-| 08 | Adversarial Attacks | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/dnn08a_adversarial_attack.ipynb) |
-
+| 08 | Adversarial Attacks | [Open](https://colab.research.google.com/github/kapikozak/Deep-Neural-Networks-2026W/blob/main/t1_goldfish_to_shark.ipynb) |
 ## 3. Language Models & Transformers
 
 | Notebook | Topic | Google Colab |
